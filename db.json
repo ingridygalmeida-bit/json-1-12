@@ -1,0 +1,53 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "João",
+      "email": "joao@email.com",
+      "senha": "2João5"
+    },
+    {
+      "id": "2",
+      "nome": "Maria",
+      "email": "maria@email.com",
+      "senha": "Maria30"
+    },
+    {
+      "id": "OTh1_mZTxYM",
+      "nome": "Kauã Almeida Pinheiro",
+      "email": "kaua.a.pinheiro@aluno.senai.br",
+      "senha": "12345"
+    },
+    {
+      "id": "aZTxEnwlF88",
+      "nome": "Ingridy Gabriely Laureano Almeida",
+      "email": "ingridy.g.almeida@aluno.senai.br",
+      "senha": "q6nmtcu8"
+    },
+    {
+      "id": "Zi0qGPyhJlU",
+      "nome": "Ingridy Gabriely Laureano Almeida",
+      "email": "ingridy.g.almeida@aluno.senai.br",
+      "senha": "q6n"
+    },
+    {
+      "id": "84lxCNALP88",
+      "nome": "Ingridy Gabriely Laureano Almeida",
+      "email": "ingridy.g.almeida@aluno.senai.br",
+      "senha": "q6nmtcu8"
+    },
+    {
+      "id": "u45RuAu41J4",
+      "nome": "Ingridy Gabriely Laureano Almeida",
+      "email": "ingridy.g.almeida@aluno.senai.br",
+      "senha": "q"
+    },
+    {
+      "id": "ASGd73gmmGI",
+      "nome": "Ingridy Gabriely Laureano Almeida",
+      "email": "ingridy.g.almeida@aluno.senai.br",
+      "senha": "1234567"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
